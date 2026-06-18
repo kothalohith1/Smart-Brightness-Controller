@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+numpy
+screen-brightness-control
+SpeechRecognition
+pyaudio
